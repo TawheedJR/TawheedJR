@@ -2,7 +2,7 @@
 
 Backend engineer based in Cairo. I work mostly in Python/Django and Java/Spring Boot, and I care about clear APIs, solid tests and databases that protect their own data.
 
-**Now:** building the backend of **Adem** at Smart Tech Solutions, a bilingual (Arabic/English) app for applying to Egyptian universities. I work on sign-in and account security, the Criteria Match engine that checks a student's grades against university requirements, and the safeguards around them (rate limiting, append-only audit records). Django, Django Ninja, PostgreSQL, pytest, GitHub Actions.
+**Now:** building the backend of **Adem** at RDL, a bilingual (Arabic/English) app for applying to Egyptian universities. I work on sign-in and account security, the Criteria Match engine that checks a student's grades against university requirements, and the safeguards around them (rate limiting, append-only audit records). Django, Django Ninja, PostgreSQL, pytest, GitHub Actions.
 
 **Before:** OAuth2 and BPMN workflow services at Sumerge (Java, Quarkus, Kong Gateway, Activiti), and automation tooling at Outsourcing Skills (Python, Flask, Selenium).
 
