@@ -8,10 +8,9 @@ Backend engineer based in Cairo. I work mostly in Python/Django and Java/Spring 
 
 **Education:** B.Sc. Computer Science and Engineering, German University in Cairo (2026). My graduation project used machine learning on 1,207 breast cancer samples to find key miRNA markers.
 
-### Things I've built
+### Some of the Things I've built
 
 - **[E-commerce platform with event-driven microservices](https://github.com/TawheedJR/ecommerce-event-driven-microservices).** In a team project I owned the user service: split it out of the monolith, published events over RabbitMQ with dead-letter queues, and talked to the other services through Feign clients with retries. Java, Spring Boot, RabbitMQ.
-- **SBOM Generator.** A plugin-based tool that lists a project's dependencies, checks each one against the OSV vulnerability database and writes a PDF security report. Java.
 - **[miRNA biomarkers of breast cancer](https://github.com/TawheedJR/mirna-breast-cancer-biomarkers).** My graduation project: DESeq2 on 1,207 TCGA breast cancer samples finds 154 miRNAs that differ between tumor and normal tissue, and random forest, SVM and LASSO classifiers tell the two apart on a held-out test set. R, Bioconductor.
 
 ### What I use most
