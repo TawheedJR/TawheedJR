@@ -20,4 +20,4 @@ Java, Python, SQL · Spring Boot, Django, Quarkus · PostgreSQL, Redis, RabbitMQ
 
 ### Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/marwan-tawheed-5a5663232/)
+[LinkedIn](https://www.linkedin.com/in/marwan-tawheed-5a5663232/) · [WhatsApp](https://wa.me/201098127051)
