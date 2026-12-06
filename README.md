@@ -2,7 +2,7 @@
 
 Backend engineer based in Cairo. I work mostly in Python/Django and Java/Spring Boot, and I care about clear APIs, solid tests and databases that protect their own data.
 
-**Now:** building the backend of **Adem** at [Rubber Duck Labs](https://www.rubberducklabs.dev/), a bilingual (Arabic/English) app for applying to Egyptian universities. I work on sign-in and account security, the Criteria Match engine that checks a student's grades against university requirements, and the safeguards around them (rate limiting, append-only audit records). Django, Django Ninja, PostgreSQL, pytest, GitHub Actions.
+**Now:** building the backend of **Adem** at [Rubber Duck Labs](https://www.rubberducklabs.dev/) ([Instagram](https://www.instagram.com/rubberducklabsrdl/)), a bilingual (Arabic/English) app for applying to Egyptian universities. I work on sign-in and account security, the Criteria Match engine that checks a student's grades against university requirements, and the safeguards around them (rate limiting, append-only audit records). Django, Django Ninja, PostgreSQL, pytest, GitHub Actions.
 
 ### What I've shipped on Adem
 
