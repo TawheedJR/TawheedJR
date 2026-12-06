@@ -4,6 +4,16 @@ Backend engineer based in Cairo. I work mostly in Python/Django and Java/Spring 
 
 **Now:** building the backend of **Adem** at RDL, a bilingual (Arabic/English) app for applying to Egyptian universities. I work on sign-in and account security, the Criteria Match engine that checks a student's grades against university requirements, and the safeguards around them (rate limiting, append-only audit records). Django, Django Ninja, PostgreSQL, pytest, GitHub Actions.
 
+### What I've shipped on Adem
+
+59 merged PRs so far, every one reviewed, CI-gated and squash-merged, with the design choices recorded in a decision log.
+
+- **Admissions matching engine.** A pure rules engine that checks a student's grades against each university's requirements across six curricula (Thanaweya Amma, IGCSE/A level, IB, American Diploma, French Bac and equivalency), with the requirement sets staff draft, approve and copy in the admin.
+- **Sign-in and accounts.** Email verification, Google and Apple sign-in (including revoking Apple's token when an account is deleted), WhatsApp phone verification, and password change and reset that ends other devices' sessions right away.
+- **Safeguards.** Rate limiting per student and per IP address on every endpoint, an audit log the database itself refuses to change, and account deletion that erases the student's data.
+- **Applications and fees.** University intakes with their application fees, the supplemental questions staff set per intake, and starting, saving and deleting an application.
+- **Tooling.** TypeScript types for the app generated from the OpenAPI schema and checked in CI, so the API and the app can't drift apart.
+
 **Before:** OAuth2 and BPMN workflow services at Sumerge (Java, Quarkus, Kong Gateway, Activiti), and automation tooling at Outsourcing Skills (Python, Flask, Selenium).
 
 **Education:** B.Sc. Computer Science and Engineering, German University in Cairo (2026). My graduation project used machine learning on 1,207 breast cancer samples to find key miRNA markers.
